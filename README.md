@@ -136,6 +136,7 @@ python -m pytest tests/ -q
 ## Beispiel-Bericht (Live-Daten)
 
 Mit echten Sistrix-Live-Daten erzeugte PDF-Berichte liegen im Repo:
+- [`docs/sistrix-weekly-report-2026-11-30.pdf`](docs/sistrix-weekly-report-2026-11-30.pdf) – **neuester Wochenbericht** (Datenstand 30.11.2026, Woche des ersten geplanten Laufs), 3 Seiten inkl. Suchvolumen-Spalte; zugehöriger Capture: [`data/live_capture_2026-11-30.json`](data/live_capture_2026-11-30.json)
 - [`docs/sample-report-live-2026-11-23.pdf`](docs/sample-report-live-2026-11-23.pdf) – 3 Seiten, inkl. Suchvolumen-Spalte (ab 23.11. aus dem `traffic`-Feld der Keyword-Zeilen); zugehöriger Capture: [`data/live_capture_2026-11-23.json`](data/live_capture_2026-11-23.json)
 - [`docs/sample-report-live-2026-11-16.pdf`](docs/sample-report-live-2026-11-16.pdf) – älterer Stand (16.11.2026)
 

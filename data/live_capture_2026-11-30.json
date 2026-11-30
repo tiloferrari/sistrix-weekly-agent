@@ -1,0 +1,889 @@
+{
+  "captured_at": "2026-11-30",
+  "country": "de",
+  "note": "Live-Abfrage ueber den Sistrix-Connector (sistrix_e5d7), Datenstand 2026-11-30 (Woche des geplanten Laufs): eigene Domain Top 50 Zeilen, Wettbewerberliste Top 12, Kandidaten-Probe Top 10, Top-3 voll (Top 30 Zeilen). search_volumes: echte monatliche Suchvolumen (keyword view=traffic, Land de, 2026-11-30).",
+  "assume_unranked_if_not_fetched": true,
+  "competitor_list": [
+    "linkedin.com",
+    "wikipedia.org",
+    "indeed.com",
+    "stepstone.de",
+    "interim-profis.com",
+    "ddim.de",
+    "gabler.de",
+    "managementangels.com",
+    "michaelpage.de",
+    "interim-aid.de",
+    "linguee.de",
+    "nigelwright.com"
+  ],
+  "own": {
+    "domain": "deutscheinterim.com",
+    "visindex": 0.0891,
+    "kwcount": 1077,
+    "kwcount_top10": 588,
+    "keywords": [
+      {
+        "keyword": "deutsche interim ag",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de"
+      },
+      {
+        "keyword": "interimmanagement",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/was-ist-interim-management"
+      },
+      {
+        "keyword": "was ist interim",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/was-ist-interim-management"
+      },
+      {
+        "keyword": "interimsmanagement einkauf",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/fachbereiche/operations-management/einkauf"
+      },
+      {
+        "keyword": "deutsche interim",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de"
+      },
+      {
+        "keyword": "was ist interim management",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/was-ist-interim-management"
+      },
+      {
+        "keyword": "interim management was ist das",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/was-ist-interim-management"
+      },
+      {
+        "keyword": "interimsgesch\u00e4ftsf\u00fchrer",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/funktionen/mittleres-management/interim-geschaeftsfuehrer"
+      },
+      {
+        "keyword": "interim recruiting",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/fachbereiche/personalwesen/recruiting"
+      },
+      {
+        "keyword": "interim management berlin",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/regionen/interim-management-berlin"
+      },
+      {
+        "keyword": "interim management frankfurt",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/regionen/interim-management-frankfurt"
+      },
+      {
+        "keyword": "interim manager frankfurt",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/regionen/interim-management-frankfurt"
+      },
+      {
+        "keyword": "interim manager vertrieb",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/fachbereiche/vertrieb"
+      },
+      {
+        "keyword": "interim coo",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/funktionen/c-level/interim-coo"
+      },
+      {
+        "keyword": "interim management essen",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/regionen/interim-management-essen"
+      },
+      {
+        "keyword": "interim sales management",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/fachbereiche/vertrieb"
+      },
+      {
+        "keyword": "interim cro",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/funktionen/c-level/interim-cro"
+      },
+      {
+        "keyword": "blog interim management",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/publikationen/blog"
+      },
+      {
+        "keyword": "management interim",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/was-ist-interim-management"
+      },
+      {
+        "keyword": "interim management stuttgart",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/regionen/interim-management-stuttgart"
+      },
+      {
+        "keyword": "finance interim manager",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/fachbereiche/finanzen"
+      },
+      {
+        "keyword": "was ist ein interim",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/was-ist-interim-management"
+      },
+      {
+        "keyword": "interim vertrieb",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/fachbereiche/vertrieb"
+      },
+      {
+        "keyword": "interim management vertrieb",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/fachbereiche/vertrieb"
+      },
+      {
+        "keyword": "interim qualit\u00e4tsmanager",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/fachbereiche/operations-management/qualitaetsmanagement"
+      },
+      {
+        "keyword": "interim management controlling",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/fachbereiche/finanzen/controlling"
+      },
+      {
+        "keyword": "interim treasury",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/fachbereiche/finanzen/treasury"
+      },
+      {
+        "keyword": "payroll interim",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/fachbereiche/personalwesen/payroll"
+      },
+      {
+        "keyword": "interims ceo",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/manager-uebersicht/interim-ceo-und-experte-fuer-restrukturierung-und-transformation"
+      },
+      {
+        "keyword": "interim buchhaltung",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/fachbereiche/finanzen/buchhaltung"
+      },
+      {
+        "keyword": "interim controlling",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/fachbereiche/finanzen/controlling"
+      },
+      {
+        "keyword": "interim manager finanzen",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/fachbereiche/finanzen"
+      },
+      {
+        "keyword": "gesch\u00e4ftsf\u00fchrer auf zeit",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/funktionen/mittleres-management/interim-geschaeftsfuehrer"
+      },
+      {
+        "keyword": "interim supply chain",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/fachbereiche/operations-management/supply-chain-management"
+      },
+      {
+        "keyword": "interim marketing management",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/fachbereiche/marketing"
+      },
+      {
+        "keyword": "interim ag",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de"
+      },
+      {
+        "keyword": "interimsl\u00f6sung personal",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/fachbereiche/personalwesen"
+      },
+      {
+        "keyword": "interims management m\u00fcnchen",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/regionen/interim-management-muenchen"
+      },
+      {
+        "keyword": "interim ceo deutsch",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/funktionen/c-level/interim-ceo"
+      },
+      {
+        "keyword": "interim management recruitment",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/fachbereiche/personalwesen/recruiting"
+      },
+      {
+        "keyword": "interimsmanagement frankfurt",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/regionen/interim-management-frankfurt"
+      },
+      {
+        "keyword": "interim cdo",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/funktionen/c-level/interim-cdo"
+      },
+      {
+        "keyword": "interim management n\u00fcrnberg",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/regionen/interim-management-nuernberg"
+      },
+      {
+        "keyword": "interim management buchhaltung",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/fachbereiche/finanzen/rechnungswesen"
+      },
+      {
+        "keyword": "interim ingenieur",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/manager-uebersicht/5774-ingenieur-automatisierung-komplexe-produktion"
+      },
+      {
+        "keyword": "interim manager cro",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/funktionen/c-level/interim-cro"
+      },
+      {
+        "keyword": "interim management bonn",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/regionen/interim-management-bonn"
+      },
+      {
+        "keyword": "hrbp interim",
+        "position": 1,
+        "url": "https://www.deutscheinterim.com/de/fachbereiche/personalwesen/hr-business-partner"
+      }
+    ]
+  },
+  "competitor_candidates": [
+    {
+      "domain": "michaelpage.de",
+      "visindex": 0.83,
+      "kwcount_top10": null,
+      "top_keywords": [
+        "michael page",
+        "page personnel",
+        "gebietsverkaufsleiter",
+        "michael page berlin",
+        "property manager deutsch"
+      ],
+      "keywords": [
+        {
+          "keyword": "michael page",
+          "position": 1,
+          "url": "https://www.michaelpage.de/"
+        },
+        {
+          "keyword": "page personnel",
+          "position": 1,
+          "url": "https://www.michaelpage.de/"
+        },
+        {
+          "keyword": "gebietsverkaufsleiter",
+          "position": 1,
+          "url": "https://www.michaelpage.de/jobs/gebietsverkaufsleiter/deutschland"
+        },
+        {
+          "keyword": "michael page berlin",
+          "position": 1,
+          "url": "https://www.michaelpage.de/kontakt/berlin"
+        },
+        {
+          "keyword": "property manager deutsch",
+          "position": 1,
+          "url": "https://www.michaelpage.de/advice/karriere-tipps/property-manager-gehalt-aufgaben-ausbildung"
+        },
+        {
+          "keyword": "michael page d\u00fcsseldorf",
+          "position": 1,
+          "url": "https://www.michaelpage.de/kontakt/duesseldorf"
+        },
+        {
+          "keyword": "head of accounting",
+          "position": 1,
+          "url": "https://www.michaelpage.de/jobs/head-of-accounting"
+        },
+        {
+          "keyword": "mypage",
+          "position": 1,
+          "url": "https://www.michaelpage.de/mypage"
+        },
+        {
+          "keyword": "michael page hamburg",
+          "position": 1,
+          "url": "https://www.michaelpage.de/kontakt/hamburg"
+        },
+        {
+          "keyword": "headhunter finance",
+          "position": 1,
+          "url": "https://www.michaelpage.de/personalberatung/finance-accounting"
+        }
+      ]
+    },
+    {
+      "domain": "nigelwright.com",
+      "visindex": 0.0296,
+      "kwcount_top10": 669,
+      "top_keywords": [
+        "nigel wright",
+        "headhunter einkauf",
+        "interim manager einkauf",
+        "nigel wright group",
+        "headhunter marketing",
+        "headhunter finanzen m\u00fcnchen"
+      ],
+      "keywords": [
+        {
+          "keyword": "nigel wright",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de/stellenangebote"
+        },
+        {
+          "keyword": "headhunter einkauf",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de/personalberatung-einkauf-supply-chain"
+        },
+        {
+          "keyword": "interim manager einkauf",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de/interim-management-einkauf"
+        },
+        {
+          "keyword": "nigel wright group",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de"
+        },
+        {
+          "keyword": "headhunter marketing",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de/headhunter-marketing-frankfurt"
+        },
+        {
+          "keyword": "headhunter finanzen m\u00fcnchen",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de/headhunter-munchen-finanzen"
+        },
+        {
+          "keyword": "headhunter fashion",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de/headhunter-personalberatung-fashion-lifestyle"
+        },
+        {
+          "keyword": "executive search marketing",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de/headhunter-marketing-frankfurt"
+        },
+        {
+          "keyword": "marketing recruitment",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de/marketing-recruitment"
+        },
+        {
+          "keyword": "interim logistik",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de/interim-management-logistik"
+        },
+        {
+          "keyword": "headhunter digitalisierung",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de/headhunter-digitale-transformation-deutschland"
+        },
+        {
+          "keyword": "personalberatung ingenieure",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de/personalvermittlung-ingenieure-koln"
+        },
+        {
+          "keyword": "personalvermittlung f\u00fcr ingenieure",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de/personalvermittlung-ingenieure-koln"
+        },
+        {
+          "keyword": "personalberater digital",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de/personalberatung-digital-marketing"
+        },
+        {
+          "keyword": "headhunter it k\u00f6ln",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de/it-headhunter-koln"
+        },
+        {
+          "keyword": "interim leadership",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de/c-level-interim-management-deutschland"
+        },
+        {
+          "keyword": "personalberatung logistik m\u00fcnchen",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de/personalberatung-logistik-munchen"
+        },
+        {
+          "keyword": "personalvermittlung ingenieure k\u00f6ln",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de/personalvermittlung-ingenieure-koln"
+        },
+        {
+          "keyword": "data science recruitment",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de/data-science-recruitment-germany"
+        },
+        {
+          "keyword": "personalberatung digitalisierung",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de/personalberatung-digital-marketing"
+        },
+        {
+          "keyword": "personalvermittlung it frankfurt",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de/personalberatung-it-frankfurt-am-main"
+        },
+        {
+          "keyword": "personalvermittlung m\u00fcnchen ingenieure",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de/headhunter-munchen-ingenieur"
+        },
+        {
+          "keyword": "headhunter tourismus",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de/headhunter-touristik-reisen-freizeit"
+        },
+        {
+          "keyword": "marketing consultant agency",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de/marketing-recruitment"
+        },
+        {
+          "keyword": "interimsmanagement d\u00fcsseldorf",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de/interimsmanagement-dusseldorf"
+        },
+        {
+          "keyword": "headhunter hamburg logistik",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de/personalberatung-logistik-hamburg"
+        },
+        {
+          "keyword": "personalvermittlung hamburg marketing",
+          "position": 1,
+          "url": "https://www.nigelwright.com/de/personalvermittlung-hamburg-marketing"
+        }
+      ],
+      "kwcount": 1107
+    },
+    {
+      "domain": "ddim.de",
+      "visindex": 0.0602,
+      "kwcount_top10": null,
+      "top_keywords": [
+        "ddim",
+        "wie wird man aufsichtsrat",
+        "ddim provider",
+        "ddim vorstand",
+        "ddim regional"
+      ],
+      "keywords": [
+        {
+          "keyword": "ddim",
+          "position": 1,
+          "url": "https://ddim.de/"
+        },
+        {
+          "keyword": "wie wird man aufsichtsrat",
+          "position": 1,
+          "url": "https://ddim.de/zehn-tipps-zum-gefundenwerden-in-der-aufsichtsrats-und-beiratslandschaft/"
+        },
+        {
+          "keyword": "ddim provider",
+          "position": 1,
+          "url": "https://ddim.de/ddim/partner-und-kooperationen/assoziierte-provider/"
+        },
+        {
+          "keyword": "ddim vorstand",
+          "position": 1,
+          "url": "https://ddim.de/ddim/ueber-uns/vorstand/"
+        },
+        {
+          "keyword": "ddim regional",
+          "position": 1,
+          "url": "https://ddim.de/events/ddim-regional-berlin-21-mai-2026/"
+        },
+        {
+          "keyword": "ddim mitgliedschaft",
+          "position": 1,
+          "url": "https://ddim.de/interim-manager-ddim/mitglied-werden/voraussetzungen-fuer-die-ddim-mitgliedschaft/"
+        },
+        {
+          "keyword": "aufsichtsrat werden",
+          "position": 1,
+          "url": "https://ddim.de/zehn-tipps-zum-gefundenwerden-in-der-aufsichtsrats-und-beiratslandschaft/"
+        }
+      ]
+    },
+    {
+      "domain": "interim-profis.com",
+      "visindex": 0.1264,
+      "kwcount_top10": 551,
+      "top_keywords": [
+        "was bedeutet interim",
+        "interim profis",
+        "gespr\u00e4che f\u00fchren",
+        "interim manager tagessatz",
+        "interimsgesch\u00e4ftsf\u00fchrer",
+        "interim personalleiter"
+      ],
+      "keywords": [
+        {
+          "keyword": "was bedeutet interim",
+          "position": 1,
+          "url": "https://www.interim-profis.com/fachartikel/was-bedeutet-interim-management.html"
+        },
+        {
+          "keyword": "interim profis",
+          "position": 1,
+          "url": "https://www.interim-profis.com/"
+        },
+        {
+          "keyword": "gespr\u00e4che f\u00fchren",
+          "position": 1,
+          "url": "https://www.interim-profis.com/fachartikel/die-10-erfolgsregeln-fuer-eine-gute-gespraechsfuehrung.html"
+        },
+        {
+          "keyword": "interim manager tagessatz",
+          "position": 1,
+          "url": "https://www.interim-profis.com/fachartikel/tagessatz-interim-manager-zu-discountpreisen.html"
+        },
+        {
+          "keyword": "interimsgesch\u00e4ftsf\u00fchrer",
+          "position": 1,
+          "url": "https://www.interim-profis.com/funktion/ceo-interims-geschaeftsfuehrer.html"
+        },
+        {
+          "keyword": "interim personalleiter",
+          "position": 1,
+          "url": "https://www.interim-profis.com/funktion/interim-personalleiter.html"
+        },
+        {
+          "keyword": "konversation f\u00fchren",
+          "position": 1,
+          "url": "https://www.interim-profis.com/fachartikel/die-10-erfolgsregeln-fuer-eine-gute-gespraechsfuehrung.html"
+        },
+        {
+          "keyword": "interim manager controlling",
+          "position": 1,
+          "url": "https://www.interim-profis.com/fachartikel/interim-leiter-controlling.html"
+        },
+        {
+          "keyword": "interim management vermittlung",
+          "position": 1,
+          "url": "https://www.interim-profis.com/"
+        },
+        {
+          "keyword": "interim projektleiter",
+          "position": 1,
+          "url": "https://www.interim-profis.com/fachartikel/interim-projektleiter.html"
+        },
+        {
+          "keyword": "interim vermittlung",
+          "position": 1,
+          "url": "https://www.interim-profis.com/"
+        },
+        {
+          "keyword": "interim management mittelstand",
+          "position": 1,
+          "url": "https://www.interim-profis.com/interim-management-mittelstand.html"
+        },
+        {
+          "keyword": "interim werksleiter",
+          "position": 1,
+          "url": "https://www.interim-profis.com/funktion/interim-werksleiter.html"
+        },
+        {
+          "keyword": "interim leiter einkauf",
+          "position": 1,
+          "url": "https://www.interim-profis.com/fachartikel/interim-manager-leitung-einkauf.html"
+        },
+        {
+          "keyword": "projektleiter auf zeit",
+          "position": 1,
+          "url": "https://www.interim-profis.com/funktion/interim-projektmanager.html"
+        },
+        {
+          "keyword": "interim werkleiter",
+          "position": 1,
+          "url": "https://www.interim-profis.com/funktion/interim-werksleiter.html"
+        },
+        {
+          "keyword": "manager finden",
+          "position": 1,
+          "url": "https://www.interim-profis.com/interim-manager-suche/interim-manager-suche.html"
+        },
+        {
+          "keyword": "interim d\u00fcsseldorf",
+          "position": 1,
+          "url": "https://www.interim-profis.com/region/duesseldorf.html"
+        },
+        {
+          "keyword": "cfo auf zeit",
+          "position": 1,
+          "url": "https://www.interim-profis.com/funktion/interim-cfo.html"
+        }
+      ],
+      "kwcount": 951
+    },
+    {
+      "domain": "managementangels.com",
+      "visindex": 0.0104,
+      "kwcount_top10": null,
+      "top_keywords": [
+        "management angels",
+        "management angels gmbh",
+        "interim international",
+        "interims management hamburg",
+        "interim management freiburg"
+      ],
+      "keywords": [
+        {
+          "keyword": "management angels",
+          "position": 1,
+          "url": "https://www.managementangels.com/"
+        },
+        {
+          "keyword": "management angels gmbh",
+          "position": 1,
+          "url": "https://www.managementangels.com/standorte/stuttgart/"
+        },
+        {
+          "keyword": "interim international",
+          "position": 1,
+          "url": "https://www.managementangels.com/funktionen/international/"
+        },
+        {
+          "keyword": "interims management hamburg",
+          "position": 1,
+          "url": "https://www.managementangels.com/standorte/hamburg/"
+        },
+        {
+          "keyword": "interim management freiburg",
+          "position": 1,
+          "url": "https://www.managementangels.com/standorte/freiburg/"
+        },
+        {
+          "keyword": "management angels hamburg",
+          "position": 1,
+          "url": "https://www.managementangels.com/"
+        },
+        {
+          "keyword": "management angels frankfurt",
+          "position": 1,
+          "url": "https://www.managementangels.com/standorte/frankfurt/"
+        },
+        {
+          "keyword": "spesen interim manager",
+          "position": 1,
+          "url": "https://www.managementangels.com/kosten-interim-management/"
+        }
+      ]
+    },
+    {
+      "domain": "interim-aid.de",
+      "visindex": 0.0362,
+      "kwcount_top10": 176,
+      "top_keywords": [
+        "interim manager digitalisierung",
+        "interim medizin",
+        "interim payroll",
+        "outplacement manager",
+        "interimsmanager hr",
+        "ceo auf zeit"
+      ],
+      "keywords": [
+        {
+          "keyword": "interim manager digitalisierung",
+          "position": 1,
+          "url": "https://www.interim-aid.de/interim-manager-digitalisierung/"
+        },
+        {
+          "keyword": "interim medizin",
+          "position": 1,
+          "url": "https://www.interim-aid.de/interim-manager-healthcare/"
+        },
+        {
+          "keyword": "interim payroll",
+          "position": 1,
+          "url": "https://www.interim-aid.de/interim-manager/entgeltabrechnung-payroll/"
+        },
+        {
+          "keyword": "outplacement manager",
+          "position": 1,
+          "url": "https://www.interim-aid.de/interim-manager/outplacement/"
+        },
+        {
+          "keyword": "interimsmanager hr",
+          "position": 1,
+          "url": "https://www.interim-aid.de/interim-manager-hr/"
+        },
+        {
+          "keyword": "ceo auf zeit",
+          "position": 1,
+          "url": "https://www.interim-aid.de/interim-ceo/"
+        },
+        {
+          "keyword": "interim wiesbaden",
+          "position": 1,
+          "url": "https://www.interim-aid.de/"
+        },
+        {
+          "keyword": "interim medical staffing manager",
+          "position": 1,
+          "url": "https://www.interim-aid.de/interim-manager-healthcare/"
+        },
+        {
+          "keyword": "was ist ein interim manager",
+          "position": 2,
+          "url": "https://www.interim-aid.de/wissen/blog/detail/was-ist-ein-interim-manager-aufgaben-vorteile-und-einsatzbereiche/"
+        },
+        {
+          "keyword": "interim cto",
+          "position": 2,
+          "url": "https://www.interim-aid.de/interim-cto/"
+        },
+        {
+          "keyword": "interim manager finden",
+          "position": 2,
+          "url": "https://www.interim-aid.de/interim-manager/"
+        },
+        {
+          "keyword": "interim buchhaltung",
+          "position": 2,
+          "url": "https://www.interim-aid.de/interim-manager/interim-finanzbuchhalter/"
+        },
+        {
+          "keyword": "gesch\u00e4ftsf\u00fchrer auf zeit",
+          "position": 2,
+          "url": "https://www.interim-aid.de/interim-ceo/"
+        },
+        {
+          "keyword": "interims manager bedeutung",
+          "position": 2,
+          "url": "https://www.interim-aid.de/wissen/blog/detail/was-ist-ein-interim-manager-aufgaben-vorteile-und-einsatzbereiche/"
+        },
+        {
+          "keyword": "hr interim management berlin",
+          "position": 2,
+          "url": "https://www.interim-aid.de/interim-manager-berlin/"
+        },
+        {
+          "keyword": "interim cfo frankfurt",
+          "position": 2,
+          "url": "https://www.interim-aid.de/interim-manager-frankfurt/"
+        },
+        {
+          "keyword": "interims chefarzt",
+          "position": 2,
+          "url": "https://www.interim-aid.de/wissen/blog/detail/was-ist-ein-interims-chef-und-wann-braucht-ein-unternehmen-fuehrung-auf-zeit/"
+        },
+        {
+          "keyword": "mangelnde kapazit\u00e4t",
+          "position": 2,
+          "url": "https://www.interim-aid.de/wissen/blog/detail/wenn-kapazitaeten-fehlen-aber-entscheidungen-nicht-warten-duerfen/"
+        },
+        {
+          "keyword": "interim ceo roles",
+          "position": 2,
+          "url": "https://www.interim-aid.de/interim-ceo/"
+        },
+        {
+          "keyword": "interim manager agb",
+          "position": 2,
+          "url": "https://www.interim-aid.de/agb/"
+        },
+        {
+          "keyword": "interim group blog",
+          "position": 2,
+          "url": "https://www.interim-aid.de/wissen/blog/"
+        },
+        {
+          "keyword": "interim manager",
+          "position": 3,
+          "url": "https://www.interim-aid.de/interim-manager/"
+        },
+        {
+          "keyword": "interim manager bedeutung",
+          "position": 3,
+          "url": "https://www.interim-aid.de/wissen/blog/detail/was-ist-ein-interim-manager-aufgaben-vorteile-und-einsatzbereiche/"
+        },
+        {
+          "keyword": "interim manager controlling",
+          "position": 3,
+          "url": "https://www.interim-aid.de/interim-manager/interim-controller/"
+        },
+        {
+          "keyword": "interim werksleiter",
+          "position": 3,
+          "url": "https://www.interim-aid.de/interim-werkleiter/"
+        },
+        {
+          "keyword": "payroll interim",
+          "position": 3,
+          "url": "https://www.interim-aid.de/interim-manager/entgeltabrechnung-payroll/"
+        },
+        {
+          "keyword": "interim werkleiter",
+          "position": 3,
+          "url": "https://www.interim-aid.de/interim-werkleiter/"
+        },
+        {
+          "keyword": "interim provider hamburg",
+          "position": 3,
+          "url": "https://www.interim-aid.de/interim-manager-hamburg/"
+        },
+        {
+          "keyword": "interim manager mittelstand",
+          "position": 3,
+          "url": "https://www.interim-aid.de/interim-manager-stuttgart/"
+        },
+        {
+          "keyword": "interim chef",
+          "position": 3,
+          "url": "https://www.interim-aid.de/wissen/blog/detail/was-ist-ein-interims-chef-und-wann-braucht-ein-unternehmen-fuehrung-auf-zeit/"
+        }
+      ],
+      "kwcount": 258
+    }
+  ],
+  "search_volumes": {
+    "interim manager digitalisierung": 20,
+    "headhunter marketing": 100,
+    "interim d\u00fcsseldorf": 10,
+    "headhunter einkauf": 100,
+    "interim manager tagessatz": 150,
+    "headhunter fashion": 60,
+    "interim management mittelstand": 30,
+    "headhunter finanzen m\u00fcnchen": 80,
+    "interim leiter einkauf": 20,
+    "data science recruitment": 10,
+    "headhunter digitalisierung": 10,
+    "interim medizin": 10,
+    "interim management vermittlung": 50,
+    "interim payroll": 10,
+    "headhunter hamburg logistik": 10,
+    "interim manager controlling": 50,
+    "headhunter it k\u00f6ln": 20,
+    "interim personalleiter": 70,
+    "hr interim management berlin": 10,
+    "interim profis": 200,
+    "interim ceo roles": 10,
+    "interimsmanager hr": 10
+  }
+}
